@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How Good Is Your Memory?</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🧠 How Good Is Your Memory?</h1>
+
+    <p>
+        Click <b>Play Game</b> to begin.<br>
+        Match all the fruit pairs within <b>60 seconds</b>.
+    </p>
+
+    <!-- Timer & Attempts -->
+    <div class="info">
+
+        <div class="box">
+            ⏳ Time Left
+            <h2><span id="timer">60</span> sec</h2>
+        </div>
+
+        <div class="box">
+            🖱 Attempts
+            <h2><span id="attempt">0</span></h2>
+        </div>
+
+    </div>
+
+    <!-- Play Button -->
+    <button id="playBtn">▶ Play Game</button>
+
+    <!-- Game Board -->
+    <div class="game-board" id="gameBoard">
+
+        <!-- Apple -->
+        <div class="card" data-fruit="apple">
+            <div class="front">❓</div>
+            <div class="back">
+                <img src="https://media.post.rvohealth.io/wp-content/uploads/2021/05/apples-1200x628-facebook.jpg" alt="Apple">
+            </div>
+        </div>
+
+        <div class="card" data-fruit="apple">
+            <div class="front">❓</div>
+            <div class="back">
+                <img src="https://media.post.rvohealth.io/wp-content/uploads/2021/05/apples-1200x628-facebook.jpg" alt="Apple">
+            </div>
+        </div>
+
+        <!-- Banana -->
+        <div class="card" data-fruit="banana">
+            <div class="front">❓</div>
+            <div class="back">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCWVE0ns8WrxchC7rHedPjPWI9bCI1p-cnwrIHa-V4eLfCfIwASoso4kfI&s=10" alt="Banana">
+            </div>
+        </div>
+
+        <div class="card" data-fruit="banana">
+            <div class="front">❓</div>
+            <div class="back">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCWVE0ns8WrxchC7rHedPjPWI9bCI1p-cnwrIHa-V4eLfCfIwASoso4kfI&s=10" alt="Banana">
+            </div>
+        </div>
+
+        <!-- Orange -->
+        <div class="card" data-fruit="orange">
+            <div class="front">❓</div>
+            <div class="back">
+                <img src="https://www.nalis.gov.tt/wp-content/uploads/2024/04/local-fruits-orange-500x333.jpg" alt="Orange">
+            </div>
+        </div>
+
+        <div class="card" data-fruit="orange">
+            <div class="front">❓</div>
+            <div class="back">
+                <img src="https://www.nalis.gov.tt/wp-content/uploads/2024/04/local-fruits-orange-500x333.jpg" alt="Orange">
+            </div>
+        </div>
+
+        <!-- Strawberry -->
+        <div class="card" data-fruit="strawberry">
+            <div class="front">❓</div>
+            <div class="back">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdk1xNsGYkp5EsfFPf2fxew4iBSl-KyU-8QUqNdBYDcrj8aDqLeVScCbyf&s=10" alt="Strawberry">
+            </div>
+        </div>
+
+        <div class="card" data-fruit="strawberry">
+            <div class="front">❓</div>
+            <div class="back">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdk1xNsGYkp5EsfFPf2fxew4iBSl-KyU-8QUqNdBYDcrj8aDqLeVScCbyf&s=10" alt="Strawberry">
+            </div>
+        </div>
+
+        <!-- Mango -->
+        <div class="card" data-fruit="mango">
+            <div class="front">❓</div>
+            <div class="back">
+                <img src="https://nurserylive.com/cdn/shop/products/nurserylive-plants-mango-tree-grown-through-seeds-plant-16969021128844.jpg?v=1634223739" alt="Mango">
+            </div>
+        </div>
+
+        <div class="card" data-fruit="mango">
+            <div class="front">❓</div>
+            <div class="back">
+                <img src="https://nurserylive.com/cdn/shop/products/nurserylive-plants-mango-tree-grown-through-seeds-plant-16969021128844.jpg?v=1634223739" alt="Mango">
+            </div>
+        </div>
+
+        <!-- Blueberry -->
+        <div class="card" data-fruit="blueberry">
+            <div class="front">❓</div>
+            <div class="back">
+                <img src="https://hips.hearstapps.com/hmg-prod/images/blueberries-in-dish-royalty-free-image-1772132137.pjpeg?crop=0.771xw:1.00xh;0.135xw,0&resize=1200:*" alt="Blueberry">
+            </div>
+        </div>
+
+        <div class="card" data-fruit="blueberry">
+            <div class="front">❓</div>
+            <div class="back">
+                <img src="https://hips.hearstapps.com/hmg-prod/images/blueberries-in-dish-royalty-free-image-1772132137.pjpeg?crop=0.771xw:1.00xh;0.135xw,0&resize=1200:*" alt="Blueberry">
+            </div>
+        </div>
+
+        <!-- Grapes -->
+        <div class="card" data-fruit="grapes">
+            <div class="front">❓</div>
+            <div class="back">
+                <img src="https://images.apollo247.in/pd-cms/cms/2026-03/AdobeStock_743045566.jpeg?tr=q-80,f-webp,w-450,dpr-2.5,c-at_max%201125w" alt="Grapes">
+            </div>
+        </div>
+
+        <div class="card" data-fruit="grapes">
+            <div class="front">❓</div>
+            <div class="back">
+                <img src="https://images.apollo247.in/pd-cms/cms/2026-03/AdobeStock_743045566.jpeg?tr=q-80,f-webp,w-450,dpr-2.5,c-at_max%201125w" alt="Grapes">
+            </div>
+        </div>
+
+        <!-- Litchi -->
+        <div class="card" data-fruit="litchi">
+            <div class="front">❓</div>
+            <div class="back">
+                <img src="https://www.bbassets.com/media/uploads/p/l/20001176_16-fresho-litchi.jpg" alt="Litchi">
+            </div>
+        </div>
+
+        <div class="card" data-fruit="litchi">
+            <div class="front">❓</div>
+            <div class="back">
+                <img src="https://www.bbassets.com/media/uploads/p/l/20001176_16-fresho-litchi.jpg" alt="Litchi">
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Result Message -->
+    <div id="message"></div>
+
+    <!-- Restart Button (Hidden Initially) -->
+    <button id="restartBtn">🔄 Restart Game</button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
